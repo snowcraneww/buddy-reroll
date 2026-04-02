@@ -1,0 +1,37 @@
+# Smithery configuration file: https://smithery.ai/docs/build/project-config
+
+name: Buddy Reroll
+description: Claude Code /buddy pet reroll tool — search for legendary, shiny, golden pets and apply them to your Claude Code config
+
+startCommand:
+  type: 'file'
+  file: ./buddy-reroll.js
+  args: []
+  env: {}
+
+configSchema:
+  type: object
+  required: []
+  properties:
+    species:
+      type: string
+      default: capybara
+      description: Target species (duck, cat, dragon, capybara, etc.)
+    rarity:
+      type: string
+      default: legendary
+      description: Minimum rarity (common, uncommon, rare, epic, legendary)
+    shiny:
+      type: boolean
+      default: true
+      description: Require shiny variant
+    minStats:
+      type: number
+      default: 80
+      description: Minimum value for all stats (1-100)
+
+exampleConfig:
+  species: capybara
+  rarity: legendary
+  shiny: true
+  minStats: 80

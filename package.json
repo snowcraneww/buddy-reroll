@@ -1,0 +1,34 @@
+{
+  "name": "buddy-reroll",
+  "version": "1.0.0",
+  "description": "Claude Code /buddy pet reroll tool — search for your dream pet and apply it to config",
+  "type": "module",
+  "bin": {
+    "buddy-reroll": "./buddy-reroll.js",
+    "buddy-apply": "./apply.js"
+  },
+  "files": [
+    "buddy-reroll.js",
+    "apply.js",
+    "README.md",
+    "README-zh.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "reroll": "node buddy-reroll.js",
+    "apply": "node apply.js"
+  },
+  "keywords": [
+    "claude-code",
+    "buddy",
+    "pet",
+    "reroll",
+    "claude"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0",
+    "bun": ">=1.0"
+  },
+  "peerDependencies": {}
+}
